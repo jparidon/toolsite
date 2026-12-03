@@ -67,7 +67,11 @@
     {
       "id": "LE08",
       "title": "Vektorräume, lineare Abbildungen, Dualraum",
-      "week": "Woche 8 · 30.11.–06.12."
+      "week": "Woche 8 · 30.11.–06.12.",
+      "file": "le08.html",
+      "sections": 16,
+      "storagePrefix": "homa1-le08-",
+      "updated": "2026-12-03"
     },
     {
       "id": "LE09",
