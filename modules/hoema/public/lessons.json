@@ -136,6 +136,24 @@
       "sections": 0,
       "storagePrefix": "homa1-bc-",
       "updated": "2026-12-01"
+    },
+    {
+      "id": "AP1",
+      "title": "Aufholpfad Wochen 5–8: Folgen, Reihen, Vollständigkeit, Vektorräume",
+      "week": "Sondereinheit · Wochen 5–8",
+      "file": "ap1.html",
+      "sections": 18,
+      "storagePrefix": "homa1-ap1-",
+      "updated": "2026-12-03"
+    },
+    {
+      "id": "APQ",
+      "title": "AP1-Quiz: Sitzen die Werkzeuge?",
+      "week": "Sondereinheit · Quiz zu AP1",
+      "file": "apq.html",
+      "sections": 0,
+      "storagePrefix": "homa1-apq-",
+      "updated": "2026-12-03"
     }
   ]
 }
