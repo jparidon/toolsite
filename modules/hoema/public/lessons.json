@@ -154,6 +154,15 @@
       "sections": 0,
       "storagePrefix": "homa1-apq-",
       "updated": "2026-12-03"
+    },
+    {
+      "id": "KF",
+      "title": "Klausurpfad Folgen und Reihen",
+      "week": "Sondereinheit · Klausurvorbereitung (09.12.)",
+      "file": "kf.html",
+      "sections": 17,
+      "storagePrefix": "homa1-kf-",
+      "updated": "2026-12-09"
     }
   ]
 }
