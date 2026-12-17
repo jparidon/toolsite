@@ -75,12 +75,12 @@
     },
     {
       "id": "LE09",
-      "title": "Von Vektorräumen zum Gauß-Verfahren",
+      "title": "Von Vektorräumen zur Determinante",
       "week": "Woche 9 · 07.–13.12.",
       "file": "le09.html",
-      "sections": 17,
+      "sections": 19,
       "storagePrefix": "homa1-le09-",
-      "updated": "2026-12-16"
+      "updated": "2026-12-17"
     },
     {
       "id": "LE10",
